@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-aspire-nats-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-aspire-nats**.
 
 ## Read the README first
 
@@ -15,16 +15,16 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-aspire-nats-sample`
-- Solution: `Aspire.NatsSample.sln`
+- GitHub: `gordon-hung/sample-aspire-nats`
+- Solution: `SampleAspireNats.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Projects:
-  - `Aspire.NatsSample.AppHost/Aspire.NatsSample.AppHost.csproj` (Aspire app host)
-  - `Aspire.NatsSample.ClientApp.UnitTest/Aspire.NatsSample.ClientApp.UnitTest.csproj` (tests)
-  - `Aspire.NatsSample.ClientApp/Aspire.NatsSample.ClientApp.csproj` (web)
-  - `Aspire.NatsSample.ServiceApp.UnitTest/Aspire.NatsSample.ServiceApp.UnitTest.csproj` (tests)
-  - `Aspire.NatsSample.ServiceApp/Aspire.NatsSample.ServiceApp.csproj` (web)
-  - `Aspire.NatsSample.ServiceDefaults/Aspire.NatsSample.ServiceDefaults.csproj` (library)
+  - `SampleAspireNats.AppHost/SampleAspireNats.AppHost.csproj` (Aspire app host)
+  - `SampleAspireNats.ClientApp.UnitTest/SampleAspireNats.ClientApp.UnitTest.csproj` (tests)
+  - `SampleAspireNats.ClientApp/SampleAspireNats.ClientApp.csproj` (web)
+  - `SampleAspireNats.ServiceApp.UnitTest/SampleAspireNats.ServiceApp.UnitTest.csproj` (tests)
+  - `SampleAspireNats.ServiceApp/SampleAspireNats.ServiceApp.csproj` (web)
+  - `SampleAspireNats.ServiceDefaults/SampleAspireNats.ServiceDefaults.csproj` (library)
 
 ## Build and test
 

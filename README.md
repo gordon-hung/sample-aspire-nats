@@ -1,6 +1,6 @@
-# ghlearning-aspire-nats-sample
+# sample-aspire-nats
 
-[![.NET](https://github.com/gordon-hung/ghlearning-aspire-nats-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-aspire-nats-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-aspire-nats-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-aspire-nats-sample/graph/badge.svg)](https://codecov.io/gh/gordon-hung/ghlearning-aspire-nats-sample)
+[![.NET](https://github.com/gordon-hung/sample-aspire-nats/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-aspire-nats/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-aspire-nats) [![codecov](https://codecov.io/gh/gordon-hung/sample-aspire-nats/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-aspire-nats)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -28,11 +28,11 @@ Every subscriber logs the received message as JSON; the reply service also sends
 
 | Project | Responsibility |
 |---|---|
-| `Aspire.NatsSample.AppHost` | Aspire app host. Adds the `Nats` server and both services with `AddDotnetProject`. |
-| `Aspire.NatsSample.ServiceDefaults` | Shared Aspire defaults: OpenTelemetry, health checks, service discovery and resilience. |
-| `Aspire.NatsSample.ClientApp` | Web API that publishes and sends requests through `INatsConnection`. |
-| `Aspire.NatsSample.ServiceApp` | Hosts the subscriber background services. |
-| `Aspire.NatsSample.ClientApp.UnitTest` / `ServiceApp.UnitTest` | Unit tests with a substituted `INatsConnection`. No NATS server is needed. |
+| `SampleAspireNats.AppHost` | Aspire app host. Adds the `Nats` server and both services with `AddDotnetProject`. |
+| `SampleAspireNats.ServiceDefaults` | Shared Aspire defaults: OpenTelemetry, health checks, service discovery and resilience. |
+| `SampleAspireNats.ClientApp` | Web API that publishes and sends requests through `INatsConnection`. |
+| `SampleAspireNats.ServiceApp` | Hosts the subscriber background services. |
+| `SampleAspireNats.ClientApp.UnitTest` / `ServiceApp.UnitTest` | Unit tests with a substituted `INatsConnection`. No NATS server is needed. |
 
 ## Getting started
 
@@ -42,10 +42,10 @@ Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download) and a contai
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project Aspire.NatsSample.AppHost
+dotnet run --project SampleAspireNats.AppHost
 ```
 
-Then call the client with `Aspire.NatsSample.ClientApp/AspireNatsSample.ClientApp.http` or `/swagger`, and watch the `ServiceApp` logs in the Aspire dashboard.
+Then call the client with `SampleAspireNats.ClientApp/SampleAspireNats.ClientApp.http` or `/swagger`, and watch the `ServiceApp` logs in the Aspire dashboard.
 
 ## For AI agents
 
