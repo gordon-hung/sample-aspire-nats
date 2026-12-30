@@ -1,6 +1,6 @@
 # sample-aspire-nats
 
-[![.NET](https://github.com/gordon-hung/sample-aspire-nats/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-aspire-nats/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-aspire-nats) [![codecov](https://codecov.io/gh/gordon-hung/sample-aspire-nats/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-aspire-nats)
+[![.NET](https://github.com/gordon-hung/sample-aspire-nats/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-aspire-nats/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-aspire-nats) [![codecov](https://codecov.io/gh/gordon-hung/sample-aspire-nats/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-aspire-nats)
 
 [English](README.md) | **繁體中文**
 
