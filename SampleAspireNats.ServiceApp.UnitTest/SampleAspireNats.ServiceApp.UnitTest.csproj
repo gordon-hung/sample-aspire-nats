@@ -21,6 +21,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\SampleAspireNats.AppHost\SampleAspireNats.AppHost.csproj" />
     <ProjectReference Include="..\SampleAspireNats.ServiceApp\SampleAspireNats.ServiceApp.csproj" />
   </ItemGroup>
 

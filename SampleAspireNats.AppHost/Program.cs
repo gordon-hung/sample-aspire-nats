@@ -9,4 +9,4 @@ builder.AddDotnetProject("sample-aspire-nats-clientapp", "../SampleAspireNats.Cl
 	.WithReference(nats)
 	.WaitFor(nats);
 
-builder.Build().Run();
+await builder.Build().RunAsync().ConfigureAwait(false);
