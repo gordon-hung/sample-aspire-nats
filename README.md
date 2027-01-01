@@ -29,9 +29,9 @@ Every subscriber logs the received message as JSON; the reply service also sends
 | Project | Responsibility |
 |---|---|
 | `SampleAspireNats.AppHost` | Aspire app host. Adds the `Nats` server and both services with `AddDotnetProject`. |
-| `SampleAspireNats.ServiceDefaults` | Shared Aspire defaults: OpenTelemetry, health checks, service discovery and resilience. |
+| `SampleAspireNats.ServiceDefaults` | Shared Aspire defaults: OpenTelemetry, health checks, service discovery and resilience. Also holds the shared `InfoControllerBase`. |
 | `SampleAspireNats.ClientApp` | Web API that publishes and sends requests through `INatsConnection`. |
-| `SampleAspireNats.ServiceApp` | Hosts the subscriber background services. |
+| `SampleAspireNats.ServiceApp` | Hosts the subscriber background services. They share the subscription loop in `NatsSubscriberBackgroundService`. |
 | `SampleAspireNats.ClientApp.UnitTest` / `ServiceApp.UnitTest` | Unit tests with a substituted `INatsConnection`. No NATS server is needed. |
 
 ## Getting started

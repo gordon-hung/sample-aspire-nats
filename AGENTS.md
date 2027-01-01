@@ -53,4 +53,5 @@ CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/d
 - Unit tests must not need a running database or container; fake client interfaces with NSubstitute.
 - Handlers and repository implementations are `internal`; test projects see them through `InternalsVisibleTo` (plus `DynamicProxyGenAssembly2` for NSubstitute).
 - The code uses the NATS.Net v2 API (`NATS.Client.Core`, `INatsConnection`) that `Aspire.NATS.Net` provides. The legacy `NATS.Client` v1 package was unused and has been removed; do not add it back.
+- Subscriber background services derive from `NatsSubscriberBackgroundService`, which subscribes and logs. Override `HandleAsync` when a subscriber does more, as `NatsReplyBackgroundService` does.
 - Subscriber background services are tested by substituting `INatsConnection.SubscribeAsync` with an in-memory `IAsyncEnumerable<NatsMsg<ReadOnlyMemory<byte>>>`.

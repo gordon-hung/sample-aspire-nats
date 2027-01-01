@@ -29,9 +29,9 @@
 | 專案 | 職責 |
 |---|---|
 | `SampleAspireNats.AppHost` | Aspire app host。加入 `Nats` 伺服器，並以 `AddDotnetProject` 加入兩個服務。 |
-| `SampleAspireNats.ServiceDefaults` | 共用的 Aspire 預設：OpenTelemetry、健康檢查、服務探索與韌性。 |
+| `SampleAspireNats.ServiceDefaults` | 共用的 Aspire 預設：OpenTelemetry、健康檢查、服務探索與韌性，並包含共用的 `InfoControllerBase`。 |
 | `SampleAspireNats.ClientApp` | 透過 `INatsConnection` 發佈與送出請求的 Web API。 |
-| `SampleAspireNats.ServiceApp` | 承載各訂閱者背景服務。 |
+| `SampleAspireNats.ServiceApp` | 承載各訂閱者背景服務，共用的訂閱迴圈在 `NatsSubscriberBackgroundService`。 |
 | `SampleAspireNats.ClientApp.UnitTest` / `ServiceApp.UnitTest` | 以模擬的 `INatsConnection` 進行單元測試，不需要 NATS 伺服器。 |
 
 ## 開始使用

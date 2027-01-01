@@ -1,27 +1,12 @@
-﻿using System.Text.Json;
-using NATS.Client.Core;
+﻿using NATS.Client.Core;
 
 namespace SampleAspireNats.ServiceApp.Services;
 
+/// <summary>
+/// Shares the messages of a subject with the other members of queue group B.
+/// </summary>
 public class NatsGroupBBackgroundService(
 	ILogger<NatsGroupBBackgroundService> logger,
 	INatsConnection connection,
 	string subject,
-	string group) : BackgroundService
-{
-	protected override async Task ExecuteAsync(CancellationToken stoppingToken)
-	{
-		await foreach (var msg in connection.SubscribeAsync<ReadOnlyMemory<byte>>(subject: subject, string.IsNullOrEmpty(group) ? null : group, cancellationToken: stoppingToken).ConfigureAwait(false))
-		{
-			var data = new
-			{
-				LogAt = DateTimeOffset.UtcNow.ToString("O"),
-				RequestSubject = msg.Subject,
-				RequestMessage = System.Text.Encoding.UTF8.GetString(msg.Data.Span),
-				ReceiveSubject = subject,
-				ReceiveGroup = group
-			};
-			logger.LogInformation("{logInformation}", JsonSerializer.Serialize(data));
-		}
-	}
-}
+	string group) : NatsSubscriberBackgroundService(logger, connection, subject, group);
